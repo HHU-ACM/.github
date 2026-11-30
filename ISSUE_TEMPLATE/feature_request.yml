@@ -1,0 +1,24 @@
+name: 功能建议 / 新需求
+description: 为社团项目提出新功能、改进方案或题解模板建议
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: background
+    attributes:
+      label: 需求背景
+      description: 这个需求想解决什么痛点，或适用于什么社团场景？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望方案
+      description: 你希望实现的效果或大致思路
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充说明
+      description: 任何参考链接、示意图或额外说明（可选）
